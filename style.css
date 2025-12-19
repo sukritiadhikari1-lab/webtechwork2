@@ -1,0 +1,64 @@
+#container {
+    width: 80%;
+    margin: 20px auto;
+    border: 2px solid #333;
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+    border-top: 1px solid #333;
+}
+
+.sn, .address {
+    flex: 1;
+    border-right: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+.name {
+    flex: 2;
+    border-right: 1px solid #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.name-row {
+    display: flex;
+    flex: 2;
+}
+
+.fname, .lname {
+    flex: 1;
+    border-right: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+.lname {
+    border-right: none; 
+}
+
+.top-row {
+    background: #f2f2f2;
+    font-weight: bold;
+}
+
+.sub-header {
+    background: #e8e8e8;
+    font-weight: bold;
+}
+.row.data {
+  min-height: 150px;  
+}
+
+.row.data .sn,
+.row.data .fname,
+.row.data .lname,
+.row.data .address {
+  padding: 50px;      
+}
